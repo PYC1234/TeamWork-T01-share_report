@@ -2,9 +2,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "A股Beta系数估计与投资组合分析",
+    "title": "A股Beta系数估计与投资组合分析-课堂分享",
     "section": "",
-    "text": "1 A股个股Beta系数估计与投资组合分析",
+    "text": "A股个股Beta系数估计与投资组合分析",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
     ]
@@ -12,49 +12,79 @@
   {
     "objectID": "index.html#金融数据分析与建模-小组课程分享",
     "href": "index.html#金融数据分析与建模-小组课程分享",
-    "title": "A股Beta系数估计与投资组合分析",
-    "section": "1.1 金融数据分析与建模 · 小组课程分享",
-    "text": "1.1 金融数据分析与建模 · 小组课程分享\n\n报告人: 赵颐安\n小组成员: 赵颐安、谢涵宇、周楷东、李思涵、李明阳\n课程: 金融数据分析与建模\n日期: 2026年4月",
+    "title": "A股Beta系数估计与投资组合分析-课堂分享",
+    "section": "金融数据分析与建模 · 小组课程分享",
+    "text": "金融数据分析与建模 · 小组课程分享\n\n报告人: 赵颐安\n小组成员: 赵颐安、谢涵宇、周楷东、李思涵、李明阳\n课程: 金融数据分析与建模\n日期: 2026年4月",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
     ]
   },
   {
-    "objectID": "body/01_research_background.html",
-    "href": "body/01_research_background.html",
-    "title": "2  研究背景与目的",
-    "section": "",
-    "text": "2.1 1. 研究背景",
+    "objectID": "index.html#目录",
+    "href": "index.html#目录",
+    "title": "A股Beta系数估计与投资组合分析-课堂分享",
+    "section": "目录",
+    "text": "目录\n\n研究背景与目的\n数据说明\nBeta系数估计分析\n投资组合分析\n主要结论\nAI工具使用\n谢谢聆听",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>研究背景与目的</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
     ]
   },
   {
-    "objectID": "body/01_research_background.html#研究背景",
-    "href": "body/01_research_background.html#研究背景",
-    "title": "2  研究背景与目的",
-    "section": "",
-    "text": "2.1.1 什么是Beta系数？\nBeta系数（β）是衡量系统性风险的核心指标，反映个股收益对市场收益变动的敏感程度。\n\\[r_{i,t} - r_f = \\alpha_i + \\beta_i (r_{m,t} - r_f) + \\varepsilon_{i,t}\\]\n\n\n2.1.2 Beta系数的经济学含义\n\n\n\nBeta值\n含义\n风险特征\n\n\n\n\nβ &gt; 1\n进攻型股票\n波动大于市场\n\n\nβ = 1\n市场中性\n与市场同步波动\n\n\nβ &lt; 1\n防御型股票\n波动小于市场",
+    "objectID": "index.html#研究问题",
+    "href": "index.html#研究问题",
+    "title": "A股Beta系数估计与投资组合分析-课堂分享",
+    "section": "研究问题",
+    "text": "研究问题\n\n如何衡量股票的系统性风险？\n不同行业股票的Beta有何差异？\nBeta系数是否随时间变化？\n如何构建有效的投资组合？",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>研究背景与目的</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
     ]
   },
   {
-    "objectID": "body/01_research_background.html#研究目的",
-    "href": "body/01_research_background.html#研究目的",
-    "title": "2  研究背景与目的",
-    "section": "2.2 2. 研究目的",
-    "text": "2.2 2. 研究目的\n\n估计Beta系数\n分析时变特征\n构建投资组合\n评估组合绩效",
+    "objectID": "index.html#分析方法",
+    "href": "index.html#分析方法",
+    "title": "A股Beta系数估计与投资组合分析-课堂分享",
+    "section": "分析方法",
+    "text": "分析方法\n\nCAPM模型: 资本资产定价模型估计Beta\nOLS回归: 最小二乘法进行参数估计\n滚动窗口: 60日滚动窗口捕捉Beta时变特征\n均值-方差优化: 构建有效前沿\n蒙特卡洛模拟: 狄利克雷分布采样",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>研究背景与目的</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#小组成员分工",
+    "href": "index.html#小组成员分工",
+    "title": "A股Beta系数估计与投资组合分析-课堂分享",
+    "section": "小组成员分工",
+    "text": "小组成员分工\n\n\n\n成员\n分工\n\n\n\n\n赵颐安\n报告撰写与PPT制作\n\n\n谢涵宇\n数据获取与清洗\n\n\n周楷东\nBeta估计建模\n\n\n李思涵\n投资组合分析\n\n\n李明阳\n有效前沿优化",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/01_analysis approach.html",
+    "href": "body/01_analysis approach.html",
+    "title": "分析思路",
+    "section": "",
+    "text": "主要内容\n分析过程：首先获取5只A股股票的日收益率数据及沪深300指数收益率，通过CAPM回归估计各股票的全样本Beta，再分年度和滚动窗口两个维度观察Beta的时变特征，最后检验回归残差是否满足白噪声假设。\n主要结论：不同行业股票的Beta存在明显差异，高Beta股票在牛市期间收益更高但回撤也更大，低Beta股票在市场下跌时表现更抗跌。滚动窗口Beta显示部分股票的Beta会随市场环境变化而显著变动。\n投资组合：基于估计的Beta和收益率数据，构建等权重组合和均值-方差优化组合，绘制有效前沿，对比两种组合在收益率、波动率、夏普比率、最大回撤等指标上的表现。",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>分析思路</span>"
+    ]
+  },
+  {
+    "objectID": "body/01_analysis approach.html#具体步骤",
+    "href": "body/01_analysis approach.html#具体步骤",
+    "title": "分析思路",
+    "section": "具体步骤",
+    "text": "具体步骤\n① Beta估计 - 全样本Beta：全部历史数据回归 - 分年度Beta：每年单独回归 - 滚动窗口Beta：60日移动窗口\n② 组合构建 - 等权重组合 - 均值-方差优化组合（最大化夏普比率）\n③ 绩效评估 - 收益率、波动率、夏普比率 - 最大回撤 - 有效前沿对比\n数据获取 (akshare)\n       ↓\n描述性统计\n       ↓\nCAPM回归估计Beta\n       ↓\n┌──────┼──────┐\n↓      ↓      ↓\n全样本  分年度  滚动窗口\nBeta   Beta   Beta\n       ↓\n相关性分析\n       ↓\n投资组合构建\n       ↓\n绩效评估与有效前沿",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>分析思路</span>"
     ]
   },
   {
     "objectID": "body/02_data_description.html",
     "href": "body/02_data_description.html",
-    "title": "3  数据说明",
+    "title": "数据说明",
     "section": "",
-    "text": "3.1 1. 股票选取\n本研究选取5只A股代表性股票：\n市场基准: 沪深300指数 (000300.SH)",
+    "text": "1. 股票选取",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
     ]
@@ -62,9 +92,9 @@
   {
     "objectID": "body/02_data_description.html#股票选取",
     "href": "body/02_data_description.html#股票选取",
-    "title": "3  数据说明",
+    "title": "数据说明",
     "section": "",
-    "text": "股票代码\n股票名称\n所属行业\n\n\n\n\n601398.SH\n工商银行\n银行\n\n\n600887.SH\n伊利股份\n食品饮料\n\n\n000063.SZ\n中兴通讯\n通信/科技\n\n\n000538.SZ\n云南白药\n医药生物\n\n\n600028.SH\n中国石化\n石油化工",
+    "text": "1.1 选取原则\n本研究选取5只A股代表性股票，覆盖银行、消费、科技、医药、能源五大行业，力求体现A股市场的行业多样性：\n\n\n\n序号\n股票代码\n股票名称\n所属行业\n选取理由\n\n\n\n\n1\n601398.SH\n工商银行\n银行\n中国最大商业银行，国有银行代表\n\n\n2\n600887.SH\n伊利股份\n食品饮料\n消费龙头，白马股代表\n\n\n3\n000063.SZ\n中兴通讯\n通信/科技\n科技成长股，5G龙头\n\n\n4\n000538.SZ\n云南白药\n医药生物\n医药防御型，品牌中药代表\n\n\n5\n600028.SH\n中国石化\n石油化工\n能源周期型，央企代表\n\n\n\n\n\n1.2 行业特征简析\n\n银行业（ICBC）: 受到央行货币政策和监管政策的强烈影响，利率是其核心驱动因素\n食品饮料（伊利）: 受到消费升级和原材料价格影响，具有防御性特征\n科技通信（中兴）: 受到技术迭代和政策影响，波动性较高\n医药生物（云南白药）: 人口老龄化和医疗改革推动，需求稳定\n石油化工（中石化）: 受国际油价和宏观经济周期影响\n\n市场基准: 沪深300指数 (000300.SH) — 反映A股市场整体表现",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
     ]
@@ -72,9 +102,29 @@
   {
     "objectID": "body/02_data_description.html#数据信息",
     "href": "body/02_data_description.html#数据信息",
-    "title": "3  数据说明",
-    "section": "3.2 2. 数据信息",
-    "text": "3.2 2. 数据信息\n\n起始日期: 2019-01-01\n截止日期: 2026-03-25\n有效交易日: 1739天",
+    "title": "数据说明",
+    "section": "2. 数据信息",
+    "text": "2. 数据信息\n\n2.1 基本信息\n\n\n\n项目\n内容\n\n\n\n\n起始日期\n2019-01-01\n\n\n截止日期\n2026-03-25\n\n\n有效交易日\n1739天\n\n\n数据频率\n日度数据\n\n\n数据来源\nakshare金融数据库\n\n\n收益率类型\n对数收益率\n\n\n复权方式\n后复权（hfq）\n\n\n\n\n\n2.2 对数收益率计算\n本研究采用对数收益率计算股票收益：\n\\[r_t = \\ln\\left(\\frac{P_t}{P_{t-1}}\\right)\\]\n对数收益率的优点： - 时间可加性：多期收益率为各期收益率之和 - 正态分布近似：相比简单收益率更接近正态分布 - 数学性质优良：便于统计建模\n\n\n2.3 无风险利率设定\n\n\n\n参数\n值\n说明\n\n\n\n\n年化无风险利率\n2.5%\n参考国债收益率\n\n\n日频无风险利率\n0.025/252 ≈ 0.000099\n用于计算日超额收益",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/02_data_description.html#描述性统计",
+    "href": "body/02_data_description.html#描述性统计",
+    "title": "数据说明",
+    "section": "3. 描述性统计",
+    "text": "3. 描述性统计\n\n3.1 日收益率基本统计\n\n\n\n指标\nICBC\nYILI\nZTE\nYUNNAN\nSINOPEC\nCSI300\n\n\n\n\n日均收益率\n0.0003\n0.0002\n0.0003\n0.0002\n0.0002\n0.0002\n\n\n日波动率\n0.0065\n0.0151\n0.0258\n0.0156\n0.0079\n0.0120\n\n\n年化收益率\n6.57%\n5.10%\n8.41%\n4.22%\n4.88%\n6.11%\n\n\n年化波动率\n10.34%\n23.95%\n40.96%\n24.74%\n12.58%\n19.00%\n\n\n\n\n\n3.2 分布特征分析\n\n\n\n股票\n偏度\n峰度\nJB统计量\n正态性\n\n\n\n\nICBC\n0.5868\n6.6736\n3325.95\n拒绝\n\n\nYILI\n0.1345\n5.4228\n2134.60\n拒绝\n\n\nZTE\n0.3452\n2.5299\n497.17\n拒绝\n\n\nYUNNAN\n0.5535\n6.2418\n2894.00\n拒绝\n\n\nSINOPEC\n0.3188\n5.8051\n2469.89\n拒绝\n\n\nCSI300\n-0.2212\n5.8807\n2518.56\n拒绝\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\n重要发现: 所有资产收益率均显著偏离正态分布！\n\n所有资产的偏度均大于0，呈右偏（正偏）分布\n所有资产的峰度均大于3（正态分布峰度为3），存在显著的”尖峰厚尾”特征\nJarque-Bera检验的p值均为0，强烈拒绝正态性假设\n\n投资启示: 正态分布假设下的VaR等风险指标可能低估实际风险！\n\n\n\n\n3.3 波动率特征解读\n\n科技股（ZTE）: 年化波动率高达40.96%，风险最高\n银行股（ICBC）: 年化波动率仅10.34%，风险最低\n沪深300指数: 年化波动率19.00%，介于两者之间",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/02_data_description.html#数据获取代码示例",
+    "href": "body/02_data_description.html#数据获取代码示例",
+    "title": "数据说明",
+    "section": "4. 数据获取代码示例",
+    "text": "4. 数据获取代码示例\nimport akshare as ak\nimport pandas as pd\nimport numpy as np\n\n# 下载个股日度行情\ndf = ak.stock_zh_a_hist(\n    symbol='601398',      # 工商银行\n    period='daily',      # 日频\n    start_date='20190101',\n    end_date='20260325',\n    adjust='hfq'         # 后复权\n)\n\n# 下载沪深300指数\nindex_data = ak.index_zh_a_hist(\n    symbol='000300',\n    period='daily',\n    start_date='20190101',\n    end_date='20260325'\n)\n\n# 计算对数收益率\ndf['return'] = np.log(df['收盘'] / df['收盘'].shift(1))",
     "crumbs": [
       "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
     ]
@@ -82,9 +132,19 @@
   {
     "objectID": "body/03_beta_estimation.html",
     "href": "body/03_beta_estimation.html",
-    "title": "4  Beta系数估计分析",
+    "title": "Beta系数估计分析",
     "section": "",
-    "text": "4.1 1. 全样本Beta估计结果",
+    "text": "1. CAPM回归模型",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/03_beta_estimation.html#capm回归模型",
+    "href": "body/03_beta_estimation.html#capm回归模型",
+    "title": "Beta系数估计分析",
+    "section": "",
+    "text": "1.1 模型设定\n采用CAPM超额收益模型进行Beta系数估计：\n\\[r_{i,t} - r_f = \\alpha_i + \\beta_i (r_{m,t} - r_f) + \\varepsilon_{i,t}\\]\n\n\n1.2 参数解释\n\n\n\n参数\n含义\n预期符号\n\n\n\n\n\\(\\alpha_i\\)\n超额收益（Alpha）\n若显著为正，说明被低估\n\n\n\\(\\beta_i\\)\n系统性风险\n反映市场敏感度\n\n\n\\(R^2\\)\n模型解释力\n衡量市场因子对个股的解释程度\n\n\n\n\n\n1.3 估计方法\n使用OLS（普通最小二乘法）进行回归估计：\n\\[\\hat{\\beta}_i = \\frac{\\text{Cov}(r_i - r_f, r_m - r_f)}{\\text{Var}(r_m - r_f)}\\]",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
     ]
@@ -92,9 +152,19 @@
   {
     "objectID": "body/03_beta_estimation.html#全样本beta估计结果",
     "href": "body/03_beta_estimation.html#全样本beta估计结果",
-    "title": "4  Beta系数估计分析",
-    "section": "",
-    "text": "股票\nBeta\nt值\n结论\n\n\n\n\nICBC\n0.1807\n9.87\n防御性最强\n\n\nSINOPEC\n0.2231\n10.21\n低系统性风险\n\n\nYUNNAN\n0.7112\n22.31\n中等风险\n\n\nYILI\n0.7853\n25.33\n中等偏高风险\n\n\nZTE\n1.2047\n33.58\n进攻型股票",
+    "title": "Beta系数估计分析",
+    "section": "2. 全样本Beta估计结果",
+    "text": "2. 全样本Beta估计结果\n\n2.1 回归结果汇总\n\n\n\n股票\nAlpha\nt值\nBeta\nt值\nR²\n残差标准误\n\n\n\n\nICBC\n0.000127\n1.87\n0.1807\n9.87\n0.0531\n0.0062\n\n\nSINOPEC\n0.000058\n0.33\n0.2231\n10.21\n0.0567\n0.0075\n\n\nYUNNAN\n-0.000036\n-0.12\n0.7112\n22.31\n0.2226\n0.0131\n\n\nYILI\n-0.000015\n-0.05\n0.7853\n25.33\n0.2692\n0.0118\n\n\nZTE\n0.000060\n0.12\n1.2047\n33.58\n0.3929\n0.0214\n\n\n\n\n\n\n\n\n\nNote\n\n\n\n关键发现:\n\n所有Beta系数均在1%水平下显著（t值远大于2.58）\n科技股Beta最高: 中兴通讯Beta=1.2047，属于典型的进攻型股票\n银行股Beta最低: 工商银行Beta=0.1807，防御性最强\nAlpha不显著: 所有股票的Alpha均不显著，说明CAPM模型较好地解释了预期收益\nR²差异明显: ZTE的R²最高(0.39)，说明市场因子对其解释力较强\n\n\n\n\n\n2.2 Beta排序与行业对照\n低 ←────────────────────────────────→ 高\n\nICBC    SINOPEC   YUNNAN   YILI      ZTE\n0.18     0.22      0.71     0.79     1.20\n\n银行     能源     医药     消费     科技\n防御型                                  进攻型\n\n\n2.3 经济含义解读\n工商银行（Beta=0.18）: - 市场上涨1%时，工商银行仅上涨约0.18% - 适合风险厌恶型投资者 - 作为组合的”稳定器”\n中兴通讯（Beta=1.20）: - 市场上涨1%时，中兴通讯上涨约1.20% - 放大市场波动，风险高但收益潜力也高 - 适合风险偏好型投资者",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/03_beta_estimation.html#分年度beta系数",
+    "href": "body/03_beta_estimation.html#分年度beta系数",
+    "title": "Beta系数估计分析",
+    "section": "3. 分年度Beta系数",
+    "text": "3. 分年度Beta系数\n\n3.1 年度Beta变化表\n\n\n\n股票\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n\n\n\n\nICBC\n0.39\n0.32\n0.09\n0.07\n0.19\n0.10\n0.04\n\n\nYILI\n0.79\n0.95\n1.02\n0.79\n0.75\n0.68\n0.35\n\n\nZTE\n1.39\n1.23\n0.73\n1.06\n1.18\n1.23\n1.72\n\n\nYUNNAN\n0.81\n0.78\n1.10\n0.60\n0.58\n0.64\n0.35\n\n\nSINOPEC\n0.35\n0.24\n0.09\n0.20\n0.32\n0.24\n0.22\n\n\n\n\n\n3.2 时变特征分析\n\n\n\n\n\n\nTip\n\n\n\n2020年（COVID-19疫情）: - 多数股票Beta下降，反映市场恐慌期间的同涨同跌现象 - 伊利股份Beta反而上升（0.79→0.95），必需消费防御性体现\n2021年（监管收紧）: - 互联网科技股ZTE的Beta大幅下降（1.23→0.73） - 医药股YUNNAN的Beta上升（0.78→1.10）\n2022年（市场调整）: - ICBC、SINOPEC的Beta降至最低 - 银行和能源成为避风港\n2025年（科技分化）: - ZTE的Beta急剧上升至1.72 - 消费、医药Beta大幅下降",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
     ]
@@ -102,9 +172,29 @@
   {
     "objectID": "body/03_beta_estimation.html#滚动beta分析60日窗口",
     "href": "body/03_beta_estimation.html#滚动beta分析60日窗口",
-    "title": "4  Beta系数估计分析",
-    "section": "4.2 2. 滚动Beta分析（60日窗口）",
-    "text": "4.2 2. 滚动Beta分析（60日窗口）\n\n\n\n股票\n均值\n波动幅度\n\n\n\n\nICBC\n0.1442\n0.89\n\n\nZTE\n1.2610\n1.79",
+    "title": "Beta系数估计分析",
+    "section": "4. 滚动Beta分析（60日窗口）",
+    "text": "4. 滚动Beta分析（60日窗口）\n\n4.1 滚动窗口方法\n滚动Beta使用过去60个交易日的收益率数据进行估计：\n\\[\\hat{\\beta}_{i,t} = \\frac{\\text{Cov}_{60}(r_i - r_f, r_m - r_f)}{\\text{Var}_{60}(r_m - r_f)}\\]\n\n\n4.2 统计特征\n\n\n\n股票\n均值\n标准差\n最小值\n最大值\n波动幅度\n\n\n\n\nICBC\n0.1442\n0.1589\n-0.35\n0.54\n0.89\n\n\nYILI\n0.7545\n0.2812\n0.10\n1.64\n1.54\n\n\nZTE\n1.2610\n0.3867\n0.46\n2.25\n1.79\n\n\nYUNNAN\n0.6650\n0.2858\n0.12\n1.57\n1.45\n\n\nSINOPEC\n0.2129\n0.1276\n-0.21\n0.61\n0.82\n\n\n\n\n\n\n\n\n\nImportant\n\n\n\n核心洞察:\n\n科技股波动最大: ZTE的Beta波动幅度达1.79，说明其系统性风险高度不稳定\n银行股最稳定: ICBC的Beta波动幅度仅0.89，且最小值出现负值\n滚动Beta有负值: ICBC和SINOPEC的滚动Beta曾出现负值，说明这些股票在某些时期与市场反向波动",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/03_beta_estimation.html#残差诊断检验",
+    "href": "body/03_beta_estimation.html#残差诊断检验",
+    "title": "Beta系数估计分析",
+    "section": "5. 残差诊断检验",
+    "text": "5. 残差诊断检验\n\n5.1 Ljung-Box自相关检验\n检验残差是否存在序列相关性（滞后10阶）：\n\n\n\n股票\nLB统计量\np值\n结论\n\n\n\n\nICBC\n14.08\n0.17\n不拒绝H0，无自相关\n\n\nYILI\n17.97\n0.06\n不拒绝H0，无自相关\n\n\nZTE\n6.98\n0.73\n不拒绝H0，无自相关\n\n\nYUNNAN\n14.81\n0.14\n不拒绝H0，无自相关\n\n\nSINOPEC\n34.01\n0.00\n拒绝H0，存在自相关\n\n\n\n\n\n5.2 White异方差检验\n检验残差是否存在异方差：\n\n\n\n股票\nWhite统计量\np值\n结论\n\n\n\n\nICBC\n121.42\n0.00\n拒绝H0，存在异方差\n\n\nYILI\n18.52\n0.00\n拒绝H0，存在异方差\n\n\nZTE\n1.37\n0.50\n不拒绝H0，同方差\n\n\nYUNNAN\n4.75\n0.09\n不拒绝H0，同方差\n\n\nSINOPEC\n21.08\n0.00\n拒绝H0，存在异方差\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\n模型局限性:\n\n自相关问题: SINOPEC的残差存在显著自相关，说明收益率存在短期惯性或均值回复\n异方差问题: ICBC、YILI、SINOPEC的残差存在异方差，说明波动率具有时变性\n改进方向:\n\n使用GARCH模型捕捉时变波动率\n使用Newey-West标准误修正\n考虑引入其他因子（如规模、价值）",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/03_beta_estimation.html#相关性分析",
+    "href": "body/03_beta_estimation.html#相关性分析",
+    "title": "Beta系数估计分析",
+    "section": "6. 相关性分析",
+    "text": "6. 相关性分析\n\n6.1 全样本相关系数矩阵\n\n\n\n\nICBC\nYILI\nZTE\nYUNNAN\nSINOPEC\n\n\n\n\nICBC\n1.00\n0.22\n0.07\n0.16\n0.47\n\n\nYILI\n0.22\n1.00\n0.28\n0.46\n0.15\n\n\nZTE\n0.07\n0.28\n1.00\n0.27\n0.15\n\n\nYUNNAN\n0.16\n0.46\n0.27\n1.00\n0.17\n\n\nSINOPEC\n0.47\n0.15\n0.15\n0.17\n1.00\n\n\n\n\n\n6.2 相关性特征解读\n\n\n\n\n\n\nNote\n\n\n\n主要发现:\n\n最高相关性: ICBC与SINOPEC相关性达0.47，都是经济周期敏感型行业\n最低相关性: ZTE与ICBC相关性仅0.07，科技股与银行股走势相对独立\n行业内部相关: YILI与YUNNAN相关性较高(0.46)，消费和医药有相似之处\n分散化效果: 银行+科技组合能提供较好的分散化效果",
     "crumbs": [
       "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
     ]
@@ -112,9 +202,9 @@
   {
     "objectID": "body/04_portfolio_analysis.html",
     "href": "body/04_portfolio_analysis.html",
-    "title": "5  投资组合分析",
+    "title": "投资组合分析",
     "section": "",
-    "text": "5.1 1. 等权重投资组合\n每只股票权重20%。",
+    "text": "1. 等权重投资组合",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
     ]
@@ -122,9 +212,19 @@
   {
     "objectID": "body/04_portfolio_analysis.html#等权重投资组合",
     "href": "body/04_portfolio_analysis.html#等权重投资组合",
-    "title": "5  投资组合分析",
+    "title": "投资组合分析",
     "section": "",
-    "text": "5.1.1 组合绩效指标\n\n\n\n指标\n等权组合\n沪深300\n\n\n\n\n年化收益率\n5.98%\n6.11%\n\n\n年化波动率\n14.84%\n19.00%\n\n\n最大回撤\n-26.82%\n-38.65%\n\n\n夏普比率\n0.2345\n0.1889",
+    "text": "1.1 组合构建\n等权重（Equal Weight / 1/N）组合是最简单的投资组合策略，每只股票配置相同权重：\n\\[w_i = \\frac{1}{N} = \\frac{1}{5} = 20\\%\\]\n优点： - 简单易行，无需复杂优化 - 自动实现分散化 - 不依赖历史数据的估计\n\n\n1.2 组合绩效指标\n\n\n\n指标\n等权组合\n沪深300\n差异\n\n\n\n\n年化收益率\n5.98%\n6.11%\n-0.13%\n\n\n年化波动率\n14.84%\n19.00%\n-4.16%\n\n\n最大回撤\n-26.82%\n-38.65%\n+11.83%\n\n\n夏普比率\n0.2345\n0.1889\n+0.0456\n\n\nBeta\n0.6210\n1.0000\n-0.3790\n\n\n\n\n核心发现:\n\n收益率相近: 等权组合年化收益5.98%，与沪深300的6.11%相差无几\n波动率显著降低: 等权组合波动率14.84%，比沪深300低4.16个百分点（↓22%）\n最大回撤大幅改善: 最大回撤-26.82%，比沪深300少损失11.83个百分点（↓31%）\n夏普比率更高: 0.2345 vs 0.1889，风险调整后收益更优\n\n\n\n\n1.3 与单只股票对比\n\n\n\n股票/组合\n年化收益率\n年化波动率\n最大回撤\n夏普比率\n\n\n\n\nICBC\n6.43%\n10.35%\n-14.99%\n0.38\n\n\nYILI\n5.29%\n23.98%\n-51.33%\n0.12\n\n\nZTE\n8.86%\n40.94%\n-67.84%\n0.16\n\n\nYUNNAN\n4.46%\n24.74%\n-55.05%\n0.08\n\n\nSINOPEC\n4.87%\n12.60%\n-19.38%\n0.19\n\n\n等权组合\n5.98%\n14.84%\n-26.82%\n0.23\n\n\n\n分散化效果量化: - 组合波动率(14.84%)远低于单只股票平均波动率(22.52%) - 风险降低幅度：↓34% - 最大回撤改善：↓36%",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/04_portfolio_analysis.html#组合beta可加性验证",
+    "href": "body/04_portfolio_analysis.html#组合beta可加性验证",
+    "title": "投资组合分析",
+    "section": "2. 组合Beta可加性验证",
+    "text": "2. 组合Beta可加性验证\n\n2.1 CAPM理论预测\n根据CAPM理论，组合的Beta等于各股票Beta的加权平均：\n\\[\\beta_{portfolio} = \\sum_{i=1}^{N} w_i \\cdot \\beta_i\\]\n对于等权重组合： \\[\\beta_{portfolio} = \\frac{1}{N}\\sum_{i=1}^{N} \\beta_i = \\frac{0.18 + 0.22 + 0.71 + 0.79 + 1.20}{5} = 0.621\\]\n\n\n2.2 验证结果\n\n\n\n验证项\n数值\n\n\n\n\nICBC Beta\n0.1807\n\n\nYILI Beta\n0.7853\n\n\nZTE Beta\n1.2047\n\n\nYUNNAN Beta\n0.7112\n\n\nSINOPEC Beta\n0.2231\n\n\n股票Beta均值\n0.6210\n\n\n组合Beta（回归估计）\n0.6210\n\n\n差异\n0.000000\n\n\n\n\n\n\n\n\n\nNote\n\n\n\n完美验证: 组合Beta精确等于各股票Beta均值，误差为零！\n这验证了CAPM理论的核心性质——Beta的可加性。",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
     ]
@@ -132,9 +232,29 @@
   {
     "objectID": "body/04_portfolio_analysis.html#有效前沿分析",
     "href": "body/04_portfolio_analysis.html#有效前沿分析",
-    "title": "5  投资组合分析",
-    "section": "5.2 2. 有效前沿分析",
-    "text": "5.2 2. 有效前沿分析\n\n\n\n组合类型\n年化收益\n年化波动\n夏普比率\n\n\n\n\n等权重组合\n5.98%\n14.84%\n0.23\n\n\n最小方差组合\n5.88%\n9.36%\n0.36\n\n\n最大夏普组合\n6.63%\n10.28%\n0.40",
+    "title": "投资组合分析",
+    "section": "3. 有效前沿分析",
+    "text": "3. 有效前沿分析\n\n3.1 均值-方差框架\nMarkowitz（1952）提出的均值-方差模型：\n\n目标函数: 最大化夏普比率 \\[\\max_{w} \\frac{E(R_p) - R_f}{\\sigma_p}\\]\n约束条件: 权重和为1，权重非负\n\n\n\n3.2 特殊组合对比\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n组合类型\nICBC\nYILI\nZTE\nYUNNAN\nSINOPEC\n年化收益\n年化波动\n夏普比率\n\n\n\n\n等权重组合\n20%\n20%\n20%\n20%\n20%\n5.98%\n14.84%\n0.23\n\n\n最小方差组合\n61.32%\n3.89%\n1.38%\n5.37%\n28.04%\n5.88%\n9.36%\n0.36\n\n\n最大夏普组合\n91.83%\n0%\n8.17%\n0%\n0%\n6.63%\n10.28%\n0.40\n\n\n\n\n\n3.3 配置特征解读\n最小方差组合（Minimum Variance Portfolio）: - 银行股(ICBC)占比最高达61.32% - 少量配置ZTE(1.38%)获取收益增强 - 中国石化(SINOPEC)占比28.04% - 几乎完全排除YILI和YUNNAN - 波动率9.36%，为所有组合最低\n最大夏普组合（Maximum Sharpe Ratio Portfolio）: - 极度集中于ICBC(91.83%) - 少量配置ZTE(8.17%)提供收益来源 - 完全排除YILI、YUNNAN、SINOPEC - 夏普比率0.40，为最优风险收益比 - 年化收益6.63%，为所有组合最高\n\n\n\n\n\n\nTip\n\n\n\n投资启示:\n\n银行股的多重价值: 银行股在A股市场不仅Beta低、波动小，还能提供优异的风险收益比\n科技股需谨慎: 虽然ZTE的预期收益高，但高波动性使其在风险调整后收益欠佳\n消费医药的尴尬: 伊利和云南白药在有效前沿上几乎不被选中，说明其风险收益特征不够优秀",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/04_portfolio_analysis.html#蒙特卡洛模拟",
+    "href": "body/04_portfolio_analysis.html#蒙特卡洛模拟",
+    "title": "投资组合分析",
+    "section": "4. 蒙特卡洛模拟",
+    "text": "4. 蒙特卡洛模拟\n\n4.1 方法说明\n使用蒙特卡洛模拟生成大量随机组合，可视化有效前沿：\n\n生成随机权重向量（满足权重和为1且非负）\n计算每个组合的预期收益和波动率\n绘制所有组合的散点图\n标注特殊组合位置\n\n\n\n4.2 模拟次数\n\n\n\n参数\n值\n\n\n\n\n模拟次数\n50,000次\n\n\n权重分布\n狄利克雷分布(α=1)\n\n\n资产数量\n5只股票\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\n重要发现（狄利克雷分布）:\n初始使用均匀随机分布生成权重时，模拟结果严重偏离有效前沿（出现空洞）。\n原因: 均匀分布生成的权重会向边界聚集，无法均匀覆盖单纯形空间。\n解决方案: 改用狄利克雷分布进行采样，确保权重均匀分布：\n# 均匀分布（错误）\nweights = np.random.random(5)\nweights = weights / weights.sum()\n\n# 狄利克雷分布（正确）\nweights = np.random.dirichlet(np.ones(5))",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/04_portfolio_analysis.html#组合构建代码示例",
+    "href": "body/04_portfolio_analysis.html#组合构建代码示例",
+    "title": "投资组合分析",
+    "section": "5. 组合构建代码示例",
+    "text": "5. 组合构建代码示例\nimport numpy as np\nfrom scipy.optimize import minimize\n\n# 收益率和协方差矩阵（年化）\nmean_returns = np.array([0.0643, 0.0529, 0.0886, 0.0446, 0.0487])\ncov_matrix = np.array([...])  # 5x5协方差矩阵\n\n# 优化函数定义\ndef portfolio_volatility(weights, cov_matrix):\n    return np.sqrt(np.dot(weights.T, np.dot(cov_matrix, weights)))\n\ndef portfolio_sharpe(weights, mean_returns, cov_matrix, rf=0.025):\n    ret = np.dot(weights, mean_returns)\n    vol = portfolio_volatility(weights, cov_matrix)\n    return -(ret - rf) / vol\n\n# 最小方差组合\nresult_min_var = minimize(\n    lambda w: portfolio_volatility(w, cov_matrix)**2,\n    np.ones(5)/5,\n    method='SLSQP',\n    bounds=tuple((0, 1) for _ in range(5)),\n    constraints={'type': 'eq', 'fun': lambda x: np.sum(x) - 1}\n)",
     "crumbs": [
       "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
     ]
@@ -142,9 +262,9 @@
   {
     "objectID": "body/05_conclusions.html",
     "href": "body/05_conclusions.html",
-    "title": "6  主要结论",
+    "title": "主要结论",
     "section": "",
-    "text": "6.1 1. Beta系数分析结论",
+    "text": "1. Beta系数分析结论",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
     ]
@@ -152,9 +272,9 @@
   {
     "objectID": "body/05_conclusions.html#beta系数分析结论",
     "href": "body/05_conclusions.html#beta系数分析结论",
-    "title": "6  主要结论",
+    "title": "主要结论",
     "section": "",
-    "text": "风险类型\n股票\nBeta范围\n\n\n\n\n防御型\nICBC, SINOPEC\n0.18-0.22\n\n\n均衡型\nYUNNAN, YILI\n0.71-0.79\n\n\n进攻型\nZTE\n1.20",
+    "text": "1.1 系统性风险差异显著\n5只股票的Beta系数呈现明显的行业分层：\n\n\n\n风险类型\n股票\nBeta范围\n代表行业\n投资特征\n\n\n\n\n防御型\nICBC, SINOPEC\n0.18-0.22\n银行、能源\n低波动、抗跌\n\n\n均衡型\nYUNNAN, YILI\n0.71-0.79\n医药、消费\n中等波动\n\n\n进攻型\nZTE\n1.20\n科技\n高波动、弹性大\n\n\n\n\n\n\n\n\n\nImportant\n\n\n\n核心结论: 行业属性决定了股票的系统性风险水平。传统行业（银行、能源）Beta低，防御性强；科技行业Beta高，进攻性强。\n\n\n\n\n1.2 Beta呈现显著时变特征\n通过对2019-2025年数据的分析，我们发现：\n2020年（COVID-19疫情）: - 多数股票Beta下降，市场恐慌导致相关性上升 - 伊利股份Beta反而上升至0.95，必需消费品防御性凸显\n2021年（监管收紧）: - 互联网科技股ZTE的Beta大幅下降（1.23→0.73） - 医药股YUNNAN的Beta上升至1.10\n2022年（市场调整）: - ICBC的Beta降至最低0.07 - 银行和能源成为市场调整期的避风港\n2025年（科技分化）: - ZTE的Beta急剧上升至1.72，需高度关注科技股风险\n\n\n1.3 CAPM模型存在设定偏误\n\n\n\n检验\n问题股票\n结论\n\n\n\n\nLjung-Box自相关检验\nSINOPEC\n存在显著自相关\n\n\nWhite异方差检验\nICBC, YILI, SINOPEC\n存在异方差\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\n模型局限性: - CAPM为单因子模型，无法捕捉规模、价值等效应 - 实际应用中可考虑使用GARCH模型捕捉时变波动率 - 或引入Fama-French多因子模型进行改进",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
     ]
@@ -162,9 +282,39 @@
   {
     "objectID": "body/05_conclusions.html#投资组合分析结论",
     "href": "body/05_conclusions.html#投资组合分析结论",
-    "title": "6  主要结论",
-    "section": "6.2 2. 投资组合分析结论",
-    "text": "6.2 2. 投资组合分析结论\n\n分散化可降低组合风险约35%\n组合Beta完美可加",
+    "title": "主要结论",
+    "section": "2. 投资组合分析结论",
+    "text": "2. 投资组合分析结论\n\n2.1 分散化效果显著\n\n\n\n指标\n单只股票均值\n等权组合\n改善幅度\n\n\n\n\n波动率\n22.52%\n14.84%\n↓ 34%\n\n\n最大回撤\n-41.72%\n-26.82%\n↓ 36%\n\n\n\n结论: 分散化投资能显著降低组合风险，提高风险调整后收益。\n\n\n2.2 组合Beta完美可加\n\n组合Beta = 各股票Beta均值 = 0.6210\n验证了CAPM理论的核心性质\n为组合风险管理提供理论依据\n\n\n\n2.3 有效前沿启示\n\n\n\n组合类型\n建议权重\n适用投资者\n\n\n\n\n最小方差组合\nICBC 61%, SINOPEC 28%\n极度保守型\n\n\n最大夏普组合\nICBC 92%, ZTE 8%\n稳健型\n\n\n等权重组合\n各20%\n平衡型",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
+    ]
+  },
+  {
+    "objectID": "body/05_conclusions.html#投资建议",
+    "href": "body/05_conclusions.html#投资建议",
+    "title": "主要结论",
+    "section": "3. 投资建议",
+    "text": "3. 投资建议\n\n\n\n\n\n\nTip稳健型投资者\n\n\n\n构建以银行股为核心（60%+）的低Beta组合，波动率可控制在10%以内，最大回撤控制在15%以内。\n\n平衡型投资者\n采用等权重或最小方差组合配置，夏普比率可达0.35以上，在风险和收益间取得平衡。\n\n\n进取型投资者\n如果仅持有科技股（ZTE），需承受40%+年化波动和60%+最大回撤，建议控制仓位不超过30%。",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
+    ]
+  },
+  {
+    "objectID": "body/05_conclusions.html#研究局限",
+    "href": "body/05_conclusions.html#研究局限",
+    "title": "主要结论",
+    "section": "4. 研究局限",
+    "text": "4. 研究局限\n\n样本局限: 仅选取5只股票，行业覆盖不全面，未能代表整个A股市场\n模型局限: CAPM为单因子模型，未考虑Fama-French三因子/五因子模型中的规模和价值因子\n数据局限: 2019年以来的数据仅约7年，可能不经历完整牛熊周期\n交易成本: 未考虑实际交易中的佣金、滑点、印花税等成本\n流动性: 未考虑股票的流动性风险",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
+    ]
+  },
+  {
+    "objectID": "body/05_conclusions.html#未来改进方向",
+    "href": "body/05_conclusions.html#未来改进方向",
+    "title": "主要结论",
+    "section": "5. 未来改进方向",
+    "text": "5. 未来改进方向\n\n扩充样本: 扩展至沪深300成分股，覆盖更多行业\n多因子模型: 引入Fama-French三因子/五因子模型\n\n\\[R_{i,t} - R_{f,t} = \\alpha_i + \\beta_{i,MKT}MKT_t + \\beta_{i,SMB}SMB_t + \\beta_{i,HML}HML_t + \\varepsilon_{i,t}\\]\n\n高频数据: 使用5分钟或日频数据估计Beta，比较差异\n条件CAPM: 研究时变条件CAPM，考虑条件异方差\n机器学习: 使用LSTM等深度学习模型预测Beta",
     "crumbs": [
       "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
     ]
@@ -172,29 +322,49 @@
   {
     "objectID": "body/06_ai_usage.html",
     "href": "body/06_ai_usage.html",
-    "title": "7  AI工具使用说明",
+    "title": "AI工具使用说明",
     "section": "",
-    "text": "7.1 1. AI辅助研究概述",
+    "text": "1. 工具配置\n本次研究主要使用两款AI工具：\nClaude Code以项目”司机”的角色主导整个研究流程，ChatGPT主要用于事后补充验证。",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
     ]
   },
   {
-    "objectID": "body/06_ai_usage.html#ai辅助研究概述",
-    "href": "body/06_ai_usage.html#ai辅助研究概述",
-    "title": "7  AI工具使用说明",
+    "objectID": "body/06_ai_usage.html#工具配置",
+    "href": "body/06_ai_usage.html#工具配置",
+    "title": "AI工具使用说明",
     "section": "",
-    "text": "AI工具\n主要用途\n\n\n\n\nClaude Code\n代码编写与调试\n\n\nakshare\n数据获取\n\n\nstatsmodels\n计量模型",
+    "text": "工具\n定位\n使用场景\n\n\n\n\nClaude Code（VSCode插件）\n主力的代码理解和任务完成工具\n全程使用，包括代码编写、报错分析、修改调试\n\n\nChatGPT\n辅助、补充\n概念答疑、部分代码参考",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
     ]
   },
   {
-    "objectID": "body/06_ai_usage.html#关键问题发现",
-    "href": "body/06_ai_usage.html#关键问题发现",
-    "title": "7  AI工具使用说明",
-    "section": "7.2 2. 关键问题发现",
-    "text": "7.2 2. 关键问题发现\n蒙特卡洛模拟陷阱: 初始使用均匀随机分布，模拟结果偏离有效前沿。\n解决方案: 改用狄利克雷分布进行采样",
+    "objectID": "body/06_ai_usage.html#claude-code使用流程",
+    "href": "body/06_ai_usage.html#claude-code使用流程",
+    "title": "AI工具使用说明",
+    "section": "2. Claude Code使用流程",
+    "text": "2. Claude Code使用流程\n\n2.1 提问框架\n在提问前先梳理清楚以下几个要素，描述得越清楚，得到的答案越精准：\n\n\n\n\n\n\n\n\n要素\n说明\n示例\n\n\n\n\n身份\n你是谁、研究背景\n“我是金融学学生，在做A股Beta系数研究的课程报告”\n\n\n场景\n当前遇到什么问题\n“本地已有股票收益率数据，存储在returns.csv中”\n\n\n要求\n你想要什么\n“想用CAPM模型回归估计每只股票的Beta”\n\n\n输出\n期望得到什么形式\n“输出一个包含股票代码和Beta值的DataFrame”\n\n\n约束\n有没有额外限制\n“不能使用除了akshare、pandas、statsmodels以外的库”\n\n\n\n完整示例：\n我是一名中山大学金融专属学生，正在上金融数据分析与建模的课程，需要完成一个A股Beta系数研究的课程报告作业。\n\n【已有】股票日收益率数据保存在data目录下，包含5只股票和沪深300指数的收益率序列。\n\n【目标】用CAPM模型$$  r_i - r_f = α + β*(r_m - r_f) + ε $$进行回归，估计每只股票的Beta系数。\n\n【期望输出】一个包含股票代码、Beta值、t统计量、R方的结果表格。\n\n【约束】使用statsmodels进行OLS回归，不要用其他计量库。\n\n\n2.2 典型工作场景\n代码编写: 描述功能需求，Claude Code生成完整代码框架\n报错处理: 粘贴报错信息，Claude Code分析原因并给出修复建议\n代码修改: 说明修改意图，Claude Code直接改动对应文件\n\n\n2.3 有效使用心得\n\n说清楚输入输出: 描述任务时说明数据来源和期望结果，代码质量会明显提升\n分步操作: 复杂任务拆成多个小步骤，比一次性让AI写完整代码效果更好\n主动质疑: 当Claude Code的建议不符合预期时，直接指出，它会调整方向\n\n\n\n\n\n\n\nWarning\n\n\n\n保留判断力: 对金融理论和模型假设保持清醒，AI负责执行，不负责替你做判断",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/06_ai_usage.html#实际问题发现蒙特卡洛模拟陷阱",
+    "href": "body/06_ai_usage.html#实际问题发现蒙特卡洛模拟陷阱",
+    "title": "AI工具使用说明",
+    "section": "3. 实际问题发现：蒙特卡洛模拟陷阱",
+    "text": "3. 实际问题发现：蒙特卡洛模拟陷阱\n\n\n\n\n\n\nWarning\n\n\n\n问题: 初始使用均匀随机分布生成权重时，模拟结果严重偏离有效前沿——散点图中心出现明显空洞。\n原因: 均匀分布在多维空间中向边界聚集，无法均匀覆盖”权重和为1”的单纯形空间\n解决: 改用狄利克雷分布进行采样",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/06_ai_usage.html#总结",
+    "href": "body/06_ai_usage.html#总结",
+    "title": "AI工具使用说明",
+    "section": "4. 总结",
+    "text": "4. 总结\nClaude Code是本次研究的主要生产力工具，负责代码编写、报错排查、逻辑验证全流程。ChatGPT作为补充，在概念理解和代码参考层面提供辅助。AI提升的是研究效率，但金融逻辑和模型判断仍需自己把控。",
     "crumbs": [
       "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
     ]
@@ -202,9 +372,49 @@
   {
     "objectID": "body/07_thanks.html",
     "href": "body/07_thanks.html",
-    "title": "8  谢谢聆听",
+    "title": "谢谢聆听",
     "section": "",
-    "text": "8.1 报告要点回顾\n研究内容: - A股5只股票的Beta系数估计 - 系统性风险的时变特征分析 - 等权重投资组合绩效评估\n主要发现: - 科技股Beta最高(1.20)，银行股最低(0.18) - 分散化可降低组合风险约35%\n报告人: 赵颐安\n课程: 金融数据分析与建模\n时间: 2026年4月\n欢迎提问与交流！",
+    "text": "报告要点回顾",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+    ]
+  },
+  {
+    "objectID": "body/07_thanks.html#报告要点回顾",
+    "href": "body/07_thanks.html#报告要点回顾",
+    "title": "谢谢聆听",
+    "section": "",
+    "text": "研究内容\n\nA股5只股票的Beta系数估计: 工商银行、伊利股份、中兴通讯、云南白药、中国石化\n系统性风险的时变特征分析: 全样本、分年度、滚动窗口三个维度\n等权重投资组合绩效评估: 收益率、波动率、最大回撤、夏普比率\n有效前沿构建与优化: 最小方差组合、最大夏普组合\n\n\n\n主要发现\n\n\n\n发现\n具体结论\n\n\n\n\nBeta行业差异\n科技股Beta最高(1.20)，银行股最低(0.18)\n\n\nBeta时变特征\n2020年疫情期间Beta下降，2022年调整期上升\n\n\n分散化效果\n等权组合降低风险约34-36%\n\n\n最优组合\n最大夏普组合夏普比率达0.40\n\n\n\n\n\n分析方法\n\nCAPM模型 + OLS回归\n滚动窗口估计（60日）\n均值-方差优化\n蒙特卡洛模拟（狄利克雷分布采样）\n\n\n\nAI工具应用\n\nakshare金融数据库\nstatsmodels计量建模\nscipy.optimize组合优化\nMatplotlib/Seaborn可视化",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+    ]
+  },
+  {
+    "objectID": "body/07_thanks.html#联系方式",
+    "href": "body/07_thanks.html#联系方式",
+    "title": "谢谢聆听",
+    "section": "联系方式",
+    "text": "联系方式\n报告小组: G6\n课程: 金融数据分析与建模\n时间: 2026年4月\n\n\n\n\n\n\n\nNote欢迎提问与交流！\n\n\n\n如有任何问题，包括： - 研究方法的疑问 - 数据处理的讨论 - 代码实现的细节 - 投资建议的探讨\n欢迎在评论区留言，我们一起交流学习！",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+    ]
+  },
+  {
+    "objectID": "body/07_thanks.html#参考资源",
+    "href": "body/07_thanks.html#参考资源",
+    "title": "谢谢聆听",
+    "section": "参考资源",
+    "text": "参考资源\n\n\n\n资源\n链接\n\n\n\n\nakshare文档\nhttps://akshare.akfamily.xyz/\n\n\nstatsmodels文档\nhttps://www.statsmodels.org/\n\n\nscipy文档\nhttps://docs.scipy.org/\n\n\nQuarto官网\nhttps://quarto.org/",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+    ]
+  },
+  {
+    "objectID": "body/07_thanks.html#附录核心代码索引",
+    "href": "body/07_thanks.html#附录核心代码索引",
+    "title": "谢谢聆听",
+    "section": "附录：核心代码索引",
+    "text": "附录：核心代码索引\n\n\n\n文件\n功能\n\n\n\n\ndata_download.ipynb\n数据获取与清洗\n\n\nbeta_estimation.ipynb\nBeta系数估计\n\n\nportfolio_analysis.ipynb\n投资组合分析\n\n\n蒙特卡洛模拟困境.ipynb\n高维数据采样问题",
     "crumbs": [
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
     ]

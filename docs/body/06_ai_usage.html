@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>7&nbsp; AI工具使用说明 – A股Beta系数估计与投资组合分析</title>
+<title>AI工具使用说明 – A股Beta系数估计与投资组合分析-课堂分享</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -44,7 +44,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-1a3fd694021a707262e8044af066aea7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -72,6 +72,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 </head>
@@ -85,7 +86,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../body/06_ai_usage.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">AI工具使用说明</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../body/06_ai_usage.html"><span class="chapter-title">AI工具使用说明</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -100,7 +101,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="../">A股Beta系数估计与投资组合分析</a> 
+      <a href="../">A股Beta系数估计与投资组合分析-课堂分享</a> 
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -112,50 +113,42 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">A股Beta系数估计与投资组合分析</span></span></a>
+  <a href="../index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A股Beta系数估计与投资组合分析</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../body/01_research_background.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">研究背景与目的</span></span></a>
+  <a href="../body/01_analysis approach.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">分析思路</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../body/02_data_description.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">数据说明</span></span></a>
+  <a href="../body/02_data_description.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">数据说明</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../body/03_beta_estimation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Beta系数估计分析</span></span></a>
+  <a href="../body/03_beta_estimation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Beta系数估计分析</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../body/04_portfolio_analysis.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">投资组合分析</span></span></a>
+  <a href="../body/04_portfolio_analysis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">投资组合分析</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../body/05_conclusions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">主要结论</span></span></a>
+  <a href="../body/05_conclusions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">主要结论</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../body/06_ai_usage.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">AI工具使用说明</span></span></a>
+  <a href="../body/06_ai_usage.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">AI工具使用说明</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../body/07_thanks.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">谢谢聆听</span></span></a>
+  <a href="../body/07_thanks.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">谢谢聆听</span></a>
   </div>
 </li>
     </ul>
@@ -168,8 +161,15 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#ai辅助研究概述" id="toc-ai辅助研究概述" class="nav-link active" data-scroll-target="#ai辅助研究概述"><span class="header-section-number">7.1</span> 1. AI辅助研究概述</a></li>
-  <li><a href="#关键问题发现" id="toc-关键问题发现" class="nav-link" data-scroll-target="#关键问题发现"><span class="header-section-number">7.2</span> 2. 关键问题发现</a></li>
+  <li><a href="#工具配置" id="toc-工具配置" class="nav-link active" data-scroll-target="#工具配置">1. 工具配置</a></li>
+  <li><a href="#claude-code使用流程" id="toc-claude-code使用流程" class="nav-link" data-scroll-target="#claude-code使用流程">2. Claude Code使用流程</a>
+  <ul class="collapse">
+  <li><a href="#提问框架" id="toc-提问框架" class="nav-link" data-scroll-target="#提问框架">2.1 提问框架</a></li>
+  <li><a href="#典型工作场景" id="toc-典型工作场景" class="nav-link" data-scroll-target="#典型工作场景">2.2 典型工作场景</a></li>
+  <li><a href="#有效使用心得" id="toc-有效使用心得" class="nav-link" data-scroll-target="#有效使用心得">2.3 有效使用心得</a></li>
+  </ul></li>
+  <li><a href="#实际问题发现蒙特卡洛模拟陷阱" id="toc-实际问题发现蒙特卡洛模拟陷阱" class="nav-link" data-scroll-target="#实际问题发现蒙特卡洛模拟陷阱">3. 实际问题发现：蒙特卡洛模拟陷阱</a></li>
+  <li><a href="#总结" id="toc-总结" class="nav-link" data-scroll-target="#总结">4. 总结</a></li>
   </ul>
 </nav>
     </div>
@@ -178,7 +178,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">AI工具使用说明</span></h1>
+<h1 class="title"><span class="chapter-title">AI工具使用说明</span></h1>
 </div>
 
 
@@ -195,35 +195,143 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="ai辅助研究概述" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="ai辅助研究概述"><span class="header-section-number">7.1</span> 1. AI辅助研究概述</h2>
+<section id="工具配置" class="level2">
+<h2 class="anchored" data-anchor-id="工具配置">1. 工具配置</h2>
+<p>本次研究主要使用两款AI工具：</p>
 <table class="caption-top table">
+<colgroup>
+<col style="width: 28%">
+<col style="width: 28%">
+<col style="width: 42%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>AI工具</th>
-<th>主要用途</th>
+<th>工具</th>
+<th>定位</th>
+<th>使用场景</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Claude Code</td>
-<td>代码编写与调试</td>
+<td><strong>Claude Code</strong>（VSCode插件）</td>
+<td>主力的代码理解和任务完成工具</td>
+<td>全程使用，包括代码编写、报错分析、修改调试</td>
 </tr>
 <tr class="even">
-<td>akshare</td>
-<td>数据获取</td>
-</tr>
-<tr class="odd">
-<td>statsmodels</td>
-<td>计量模型</td>
+<td><strong>ChatGPT</strong></td>
+<td>辅助、补充</td>
+<td>概念答疑、部分代码参考</td>
 </tr>
 </tbody>
 </table>
+<p>Claude Code以项目”司机”的角色主导整个研究流程，ChatGPT主要用于事后补充验证。</p>
 </section>
-<section id="关键问题发现" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="关键问题发现"><span class="header-section-number">7.2</span> 2. 关键问题发现</h2>
-<p><strong>蒙特卡洛模拟陷阱</strong>: 初始使用均匀随机分布，模拟结果偏离有效前沿。</p>
-<p><strong>解决方案</strong>: 改用狄利克雷分布进行采样</p>
+<section id="claude-code使用流程" class="level2">
+<h2 class="anchored" data-anchor-id="claude-code使用流程">2. Claude Code使用流程</h2>
+<section id="提问框架" class="level3">
+<h3 class="anchored" data-anchor-id="提问框架">2.1 提问框架</h3>
+<p>在提问前先梳理清楚以下几个要素，描述得越清楚，得到的答案越精准：</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>要素</th>
+<th>说明</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>身份</strong></td>
+<td>你是谁、研究背景</td>
+<td>“我是金融学学生，在做A股Beta系数研究的课程报告”</td>
+</tr>
+<tr class="even">
+<td><strong>场景</strong></td>
+<td>当前遇到什么问题</td>
+<td>“本地已有股票收益率数据，存储在returns.csv中”</td>
+</tr>
+<tr class="odd">
+<td><strong>要求</strong></td>
+<td>你想要什么</td>
+<td>“想用CAPM模型回归估计每只股票的Beta”</td>
+</tr>
+<tr class="even">
+<td><strong>输出</strong></td>
+<td>期望得到什么形式</td>
+<td>“输出一个包含股票代码和Beta值的DataFrame”</td>
+</tr>
+<tr class="odd">
+<td><strong>约束</strong></td>
+<td>有没有额外限制</td>
+<td>“不能使用除了akshare、pandas、statsmodels以外的库”</td>
+</tr>
+</tbody>
+</table>
+<p><strong>完整示例</strong>：</p>
+<pre><code>我是一名中山大学金融专属学生，正在上金融数据分析与建模的课程，需要完成一个A股Beta系数研究的课程报告作业。
+
+【已有】股票日收益率数据保存在data目录下，包含5只股票和沪深300指数的收益率序列。
+
+【目标】用CAPM模型$$  r_i - r_f = α + β*(r_m - r_f) + ε $$进行回归，估计每只股票的Beta系数。
+
+【期望输出】一个包含股票代码、Beta值、t统计量、R方的结果表格。
+
+【约束】使用statsmodels进行OLS回归，不要用其他计量库。</code></pre>
+</section>
+<section id="典型工作场景" class="level3">
+<h3 class="anchored" data-anchor-id="典型工作场景">2.2 典型工作场景</h3>
+<p><strong>代码编写</strong>: 描述功能需求，Claude Code生成完整代码框架</p>
+<p><strong>报错处理</strong>: 粘贴报错信息，Claude Code分析原因并给出修复建议</p>
+<p><strong>代码修改</strong>: 说明修改意图，Claude Code直接改动对应文件</p>
+</section>
+<section id="有效使用心得" class="level3">
+<h3 class="anchored" data-anchor-id="有效使用心得">2.3 有效使用心得</h3>
+<div class="callout-success">
+<p><strong>说清楚输入输出</strong>: 描述任务时说明数据来源和期望结果，代码质量会明显提升</p>
+<p><strong>分步操作</strong>: 复杂任务拆成多个小步骤，比一次性让AI写完整代码效果更好</p>
+<p><strong>主动质疑</strong>: 当Claude Code的建议不符合预期时，直接指出，它会调整方向</p>
+</div>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>保留判断力</strong>: 对金融理论和模型假设保持清醒，AI负责执行，不负责替你做判断</p>
+</div>
+</div>
+</section>
+</section>
+<section id="实际问题发现蒙特卡洛模拟陷阱" class="level2">
+<h2 class="anchored" data-anchor-id="实际问题发现蒙特卡洛模拟陷阱">3. 实际问题发现：蒙特卡洛模拟陷阱</h2>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>问题</strong>: 初始使用均匀随机分布生成权重时，模拟结果严重偏离有效前沿——散点图中心出现明显空洞。</p>
+<p><strong>原因</strong>: 均匀分布在多维空间中向边界聚集，无法均匀覆盖”权重和为1”的单纯形空间</p>
+<p><strong>解决</strong>: 改用<strong>狄利克雷分布</strong>进行采样</p>
+</div>
+</div>
+</section>
+<section id="总结" class="level2">
+<h2 class="anchored" data-anchor-id="总结">4. 总结</h2>
+<p>Claude Code是本次研究的主要生产力工具，负责代码编写、报错排查、逻辑验证全流程。ChatGPT作为补充，在概念理解和代码参考层面提供辅助。AI提升的是研究效率，但金融逻辑和模型判断仍需自己把控。</p>
 
 
 </section>
@@ -632,12 +740,12 @@ ul.task-list li input[type="checkbox"] {
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
       <a href="../body/05_conclusions.html" class="pagination-link" aria-label="主要结论">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">主要结论</span></span>
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">主要结论</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="../body/07_thanks.html" class="pagination-link" aria-label="谢谢聆听">
-        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">谢谢聆听</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-title">谢谢聆听</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -646,4 +754,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

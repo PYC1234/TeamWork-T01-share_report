@@ -1,14 +1,14 @@
 project:
   type: book
-  output-dir: _book
+  output-dir: docs
 
 book:
-  title: "A股Beta系数估计与投资组合分析"
-  author: "赵颐安"
-  date: today
+  title: "A股Beta系数估计与投资组合分析-课堂分享"
+  author: "G6"
+  date: 2026.04.07
   chapters:
     - index.qmd
-    - body/01_research_background.qmd
+    - body/01_analysis approach.qmd
     - body/02_data_description.qmd
     - body/03_beta_estimation.qmd
     - body/04_portfolio_analysis.qmd
@@ -18,4 +18,11 @@ book:
 
 format:
   html:
-    theme: cosmo
+    toc: true
+    number-sections: false   #用于章节编号
+    anchor-sections: true
+    smooth-scroll: true
+    code-copy: true
+
+execute:
+  enabled: false    # 不重新执行，使用 Notebook 中已有的输出

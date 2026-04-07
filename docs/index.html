@@ -6,10 +6,10 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="赵颐安">
+<meta name="author" content="G6">
 <meta name="dcterms.date" content="2026-04-07">
 
-<title>A股Beta系数估计与投资组合分析</title>
+<title>A股Beta系数估计与投资组合分析-课堂分享</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -35,7 +35,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./body/01_research_background.html" rel="next">
+<link href="./body/01_analysis approach.html" rel="next">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -45,7 +45,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9e3e5b9121e68b3f077afb32f2c64d95.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-1a3fd694021a707262e8044af066aea7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -73,6 +73,7 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 
 
 </head>
@@ -86,7 +87,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">A股Beta系数估计与投资组合分析</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html"><span class="chapter-title">A股Beta系数估计与投资组合分析</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -101,7 +102,7 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">A股Beta系数估计与投资组合分析</a> 
+      <a href="./">A股Beta系数估计与投资组合分析-课堂分享</a> 
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -113,50 +114,42 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">A股Beta系数估计与投资组合分析</span></span></a>
+  <a href="./index.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">A股Beta系数估计与投资组合分析</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./body/01_research_background.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">研究背景与目的</span></span></a>
+  <a href="./body/01_analysis approach.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">分析思路</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./body/02_data_description.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">数据说明</span></span></a>
+  <a href="./body/02_data_description.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">数据说明</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./body/03_beta_estimation.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Beta系数估计分析</span></span></a>
+  <a href="./body/03_beta_estimation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Beta系数估计分析</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./body/04_portfolio_analysis.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">投资组合分析</span></span></a>
+  <a href="./body/04_portfolio_analysis.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">投资组合分析</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./body/05_conclusions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">主要结论</span></span></a>
+  <a href="./body/05_conclusions.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">主要结论</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./body/06_ai_usage.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">AI工具使用说明</span></span></a>
+  <a href="./body/06_ai_usage.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">AI工具使用说明</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./body/07_thanks.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">谢谢聆听</span></span></a>
+  <a href="./body/07_thanks.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">谢谢聆听</span></a>
   </div>
 </li>
     </ul>
@@ -169,9 +162,13 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#a股个股beta系数估计与投资组合分析" id="toc-a股个股beta系数估计与投资组合分析" class="nav-link active" data-scroll-target="#a股个股beta系数估计与投资组合分析"><span class="header-section-number">1</span> A股个股Beta系数估计与投资组合分析</a>
+  <li><a href="#a股个股beta系数估计与投资组合分析" id="toc-a股个股beta系数估计与投资组合分析" class="nav-link active" data-scroll-target="#a股个股beta系数估计与投资组合分析">A股个股Beta系数估计与投资组合分析</a>
   <ul class="collapse">
-  <li><a href="#金融数据分析与建模-小组课程分享" id="toc-金融数据分析与建模-小组课程分享" class="nav-link" data-scroll-target="#金融数据分析与建模-小组课程分享"><span class="header-section-number">1.1</span> 金融数据分析与建模 · 小组课程分享</a></li>
+  <li><a href="#金融数据分析与建模-小组课程分享" id="toc-金融数据分析与建模-小组课程分享" class="nav-link" data-scroll-target="#金融数据分析与建模-小组课程分享">金融数据分析与建模 · 小组课程分享</a></li>
+  <li><a href="#目录" id="toc-目录" class="nav-link" data-scroll-target="#目录">目录</a></li>
+  <li><a href="#研究问题" id="toc-研究问题" class="nav-link" data-scroll-target="#研究问题">研究问题</a></li>
+  <li><a href="#分析方法" id="toc-分析方法" class="nav-link" data-scroll-target="#分析方法">分析方法</a></li>
+  <li><a href="#小组成员分工" id="toc-小组成员分工" class="nav-link" data-scroll-target="#小组成员分工">小组成员分工</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -181,7 +178,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">A股Beta系数估计与投资组合分析</h1>
+<h1 class="title">A股Beta系数估计与投资组合分析-课堂分享</h1>
 </div>
 
 
@@ -191,7 +188,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Author</div>
     <div class="quarto-title-meta-contents">
-             <p>赵颐安 </p>
+             <p>G6 </p>
           </div>
   </div>
     
@@ -210,15 +207,83 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="a股个股beta系数估计与投资组合分析" class="level1" data-number="1">
-<h1 data-number="1"><span class="header-section-number">1</span> A股个股Beta系数估计与投资组合分析</h1>
-<section id="金融数据分析与建模-小组课程分享" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="金融数据分析与建模-小组课程分享"><span class="header-section-number">1.1</span> 金融数据分析与建模 · 小组课程分享</h2>
+<section id="a股个股beta系数估计与投资组合分析" class="level1">
+<h1>A股个股Beta系数估计与投资组合分析</h1>
+<section id="金融数据分析与建模-小组课程分享" class="level2">
+<h2 class="anchored" data-anchor-id="金融数据分析与建模-小组课程分享">金融数据分析与建模 · 小组课程分享</h2>
 <hr>
 <p><strong>报告人</strong>: 赵颐安</p>
 <p><strong>小组成员</strong>: 赵颐安、谢涵宇、周楷东、李思涵、李明阳</p>
 <p><strong>课程</strong>: 金融数据分析与建模</p>
 <p><strong>日期</strong>: 2026年4月</p>
+<hr>
+</section>
+<section id="目录" class="level2">
+<h2 class="anchored" data-anchor-id="目录">目录</h2>
+<ol type="1">
+<li>研究背景与目的</li>
+<li>数据说明</li>
+<li>Beta系数估计分析</li>
+<li>投资组合分析</li>
+<li>主要结论</li>
+<li>AI工具使用</li>
+<li>谢谢聆听</li>
+</ol>
+<hr>
+</section>
+<section id="研究问题" class="level2">
+<h2 class="anchored" data-anchor-id="研究问题">研究问题</h2>
+<ul>
+<li>如何衡量股票的系统性风险？</li>
+<li>不同行业股票的Beta有何差异？</li>
+<li>Beta系数是否随时间变化？</li>
+<li>如何构建有效的投资组合？</li>
+</ul>
+<hr>
+</section>
+<section id="分析方法" class="level2">
+<h2 class="anchored" data-anchor-id="分析方法">分析方法</h2>
+<ul>
+<li><strong>CAPM模型</strong>: 资本资产定价模型估计Beta</li>
+<li><strong>OLS回归</strong>: 最小二乘法进行参数估计</li>
+<li><strong>滚动窗口</strong>: 60日滚动窗口捕捉Beta时变特征</li>
+<li><strong>均值-方差优化</strong>: 构建有效前沿</li>
+<li><strong>蒙特卡洛模拟</strong>: 狄利克雷分布采样</li>
+</ul>
+<hr>
+</section>
+<section id="小组成员分工" class="level2">
+<h2 class="anchored" data-anchor-id="小组成员分工">小组成员分工</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>成员</th>
+<th>分工</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>赵颐安</td>
+<td>报告撰写与PPT制作</td>
+</tr>
+<tr class="even">
+<td>谢涵宇</td>
+<td>数据获取与清洗</td>
+</tr>
+<tr class="odd">
+<td>周楷东</td>
+<td>Beta估计建模</td>
+</tr>
+<tr class="even">
+<td>李思涵</td>
+<td>投资组合分析</td>
+</tr>
+<tr class="odd">
+<td>李明阳</td>
+<td>有效前沿优化</td>
+</tr>
+</tbody>
+</table>
 
 
 </section>
@@ -629,8 +694,8 @@ ul.task-list li input[type="checkbox"] {
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./body/01_research_background.html" class="pagination-link" aria-label="研究背景与目的">
-        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">研究背景与目的</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./body/01_analysis approach.html" class="pagination-link" aria-label="分析思路">
+        <span class="nav-page-text"><span class="chapter-title">分析思路</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -639,4 +704,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
