@@ -1,0 +1,212 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "A股Beta系数估计与投资组合分析",
+    "section": "",
+    "text": "1 A股个股Beta系数估计与投资组合分析",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#金融数据分析与建模-小组课程分享",
+    "href": "index.html#金融数据分析与建模-小组课程分享",
+    "title": "A股Beta系数估计与投资组合分析",
+    "section": "1.1 金融数据分析与建模 · 小组课程分享",
+    "text": "1.1 金融数据分析与建模 · 小组课程分享\n\n报告人: 赵颐安\n小组成员: 赵颐安、谢涵宇、周楷东、李思涵、李明阳\n课程: 金融数据分析与建模\n日期: 2026年4月",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/01_research_background.html",
+    "href": "body/01_research_background.html",
+    "title": "2  研究背景与目的",
+    "section": "",
+    "text": "2.1 1. 研究背景",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>研究背景与目的</span>"
+    ]
+  },
+  {
+    "objectID": "body/01_research_background.html#研究背景",
+    "href": "body/01_research_background.html#研究背景",
+    "title": "2  研究背景与目的",
+    "section": "",
+    "text": "2.1.1 什么是Beta系数？\nBeta系数（β）是衡量系统性风险的核心指标，反映个股收益对市场收益变动的敏感程度。\n\\[r_{i,t} - r_f = \\alpha_i + \\beta_i (r_{m,t} - r_f) + \\varepsilon_{i,t}\\]\n\n\n2.1.2 Beta系数的经济学含义\n\n\n\nBeta值\n含义\n风险特征\n\n\n\n\nβ &gt; 1\n进攻型股票\n波动大于市场\n\n\nβ = 1\n市场中性\n与市场同步波动\n\n\nβ &lt; 1\n防御型股票\n波动小于市场",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>研究背景与目的</span>"
+    ]
+  },
+  {
+    "objectID": "body/01_research_background.html#研究目的",
+    "href": "body/01_research_background.html#研究目的",
+    "title": "2  研究背景与目的",
+    "section": "2.2 2. 研究目的",
+    "text": "2.2 2. 研究目的\n\n估计Beta系数\n分析时变特征\n构建投资组合\n评估组合绩效",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>研究背景与目的</span>"
+    ]
+  },
+  {
+    "objectID": "body/02_data_description.html",
+    "href": "body/02_data_description.html",
+    "title": "3  数据说明",
+    "section": "",
+    "text": "3.1 1. 股票选取\n本研究选取5只A股代表性股票：\n市场基准: 沪深300指数 (000300.SH)",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/02_data_description.html#股票选取",
+    "href": "body/02_data_description.html#股票选取",
+    "title": "3  数据说明",
+    "section": "",
+    "text": "股票代码\n股票名称\n所属行业\n\n\n\n\n601398.SH\n工商银行\n银行\n\n\n600887.SH\n伊利股份\n食品饮料\n\n\n000063.SZ\n中兴通讯\n通信/科技\n\n\n000538.SZ\n云南白药\n医药生物\n\n\n600028.SH\n中国石化\n石油化工",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/02_data_description.html#数据信息",
+    "href": "body/02_data_description.html#数据信息",
+    "title": "3  数据说明",
+    "section": "3.2 2. 数据信息",
+    "text": "3.2 2. 数据信息\n\n起始日期: 2019-01-01\n截止日期: 2026-03-25\n有效交易日: 1739天",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>数据说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/03_beta_estimation.html",
+    "href": "body/03_beta_estimation.html",
+    "title": "4  Beta系数估计分析",
+    "section": "",
+    "text": "4.1 1. 全样本Beta估计结果",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/03_beta_estimation.html#全样本beta估计结果",
+    "href": "body/03_beta_estimation.html#全样本beta估计结果",
+    "title": "4  Beta系数估计分析",
+    "section": "",
+    "text": "股票\nBeta\nt值\n结论\n\n\n\n\nICBC\n0.1807\n9.87\n防御性最强\n\n\nSINOPEC\n0.2231\n10.21\n低系统性风险\n\n\nYUNNAN\n0.7112\n22.31\n中等风险\n\n\nYILI\n0.7853\n25.33\n中等偏高风险\n\n\nZTE\n1.2047\n33.58\n进攻型股票",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/03_beta_estimation.html#滚动beta分析60日窗口",
+    "href": "body/03_beta_estimation.html#滚动beta分析60日窗口",
+    "title": "4  Beta系数估计分析",
+    "section": "4.2 2. 滚动Beta分析（60日窗口）",
+    "text": "4.2 2. 滚动Beta分析（60日窗口）\n\n\n\n股票\n均值\n波动幅度\n\n\n\n\nICBC\n0.1442\n0.89\n\n\nZTE\n1.2610\n1.79",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Beta系数估计分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/04_portfolio_analysis.html",
+    "href": "body/04_portfolio_analysis.html",
+    "title": "5  投资组合分析",
+    "section": "",
+    "text": "5.1 1. 等权重投资组合\n每只股票权重20%。",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/04_portfolio_analysis.html#等权重投资组合",
+    "href": "body/04_portfolio_analysis.html#等权重投资组合",
+    "title": "5  投资组合分析",
+    "section": "",
+    "text": "5.1.1 组合绩效指标\n\n\n\n指标\n等权组合\n沪深300\n\n\n\n\n年化收益率\n5.98%\n6.11%\n\n\n年化波动率\n14.84%\n19.00%\n\n\n最大回撤\n-26.82%\n-38.65%\n\n\n夏普比率\n0.2345\n0.1889",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/04_portfolio_analysis.html#有效前沿分析",
+    "href": "body/04_portfolio_analysis.html#有效前沿分析",
+    "title": "5  投资组合分析",
+    "section": "5.2 2. 有效前沿分析",
+    "text": "5.2 2. 有效前沿分析\n\n\n\n组合类型\n年化收益\n年化波动\n夏普比率\n\n\n\n\n等权重组合\n5.98%\n14.84%\n0.23\n\n\n最小方差组合\n5.88%\n9.36%\n0.36\n\n\n最大夏普组合\n6.63%\n10.28%\n0.40",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>投资组合分析</span>"
+    ]
+  },
+  {
+    "objectID": "body/05_conclusions.html",
+    "href": "body/05_conclusions.html",
+    "title": "6  主要结论",
+    "section": "",
+    "text": "6.1 1. Beta系数分析结论",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
+    ]
+  },
+  {
+    "objectID": "body/05_conclusions.html#beta系数分析结论",
+    "href": "body/05_conclusions.html#beta系数分析结论",
+    "title": "6  主要结论",
+    "section": "",
+    "text": "风险类型\n股票\nBeta范围\n\n\n\n\n防御型\nICBC, SINOPEC\n0.18-0.22\n\n\n均衡型\nYUNNAN, YILI\n0.71-0.79\n\n\n进攻型\nZTE\n1.20",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
+    ]
+  },
+  {
+    "objectID": "body/05_conclusions.html#投资组合分析结论",
+    "href": "body/05_conclusions.html#投资组合分析结论",
+    "title": "6  主要结论",
+    "section": "6.2 2. 投资组合分析结论",
+    "text": "6.2 2. 投资组合分析结论\n\n分散化可降低组合风险约35%\n组合Beta完美可加",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>主要结论</span>"
+    ]
+  },
+  {
+    "objectID": "body/06_ai_usage.html",
+    "href": "body/06_ai_usage.html",
+    "title": "7  AI工具使用说明",
+    "section": "",
+    "text": "7.1 1. AI辅助研究概述",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/06_ai_usage.html#ai辅助研究概述",
+    "href": "body/06_ai_usage.html#ai辅助研究概述",
+    "title": "7  AI工具使用说明",
+    "section": "",
+    "text": "AI工具\n主要用途\n\n\n\n\nClaude Code\n代码编写与调试\n\n\nakshare\n数据获取\n\n\nstatsmodels\n计量模型",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/06_ai_usage.html#关键问题发现",
+    "href": "body/06_ai_usage.html#关键问题发现",
+    "title": "7  AI工具使用说明",
+    "section": "7.2 2. 关键问题发现",
+    "text": "7.2 2. 关键问题发现\n蒙特卡洛模拟陷阱: 初始使用均匀随机分布，模拟结果偏离有效前沿。\n解决方案: 改用狄利克雷分布进行采样",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>AI工具使用说明</span>"
+    ]
+  },
+  {
+    "objectID": "body/07_thanks.html",
+    "href": "body/07_thanks.html",
+    "title": "8  谢谢聆听",
+    "section": "",
+    "text": "8.1 报告要点回顾\n研究内容: - A股5只股票的Beta系数估计 - 系统性风险的时变特征分析 - 等权重投资组合绩效评估\n主要发现: - 科技股Beta最高(1.20)，银行股最低(0.18) - 分散化可降低组合风险约35%\n报告人: 赵颐安\n课程: 金融数据分析与建模\n时间: 2026年4月\n欢迎提问与交流！",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+    ]
+  }
+]
