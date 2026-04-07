@@ -1,0 +1,35 @@
+{
+  "index.qmd": {
+    "index.html": "3db9a126"
+  },
+  "intro.qmd": {
+    "intro.html": "ee0657c5"
+  },
+  "summary.qmd": {
+    "summary.html": "998b539d"
+  },
+  "references.qmd": {
+    "references.html": "2340c0e7"
+  },
+  "body/01_research_background.qmd": {
+    "01_research_background.html": "7aaa6d44"
+  },
+  "body/02_data_description.qmd": {
+    "02_data_description.html": "70076dd3"
+  },
+  "body/03_beta_estimation.qmd": {
+    "03_beta_estimation.html": "0dcdde36"
+  },
+  "body/04_portfolio_analysis.qmd": {
+    "04_portfolio_analysis.html": "e6bb6bdc"
+  },
+  "body/05_conclusions.qmd": {
+    "05_conclusions.html": "96b0b26d"
+  },
+  "body/06_ai_usage.qmd": {
+    "06_ai_usage.html": "0374e9f9"
+  },
+  "body/07_thanks.qmd": {
+    "07_thanks.html": "c5be9256"
+  }
+}

@@ -1,0 +1,21 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "A股Beta系数估计与投资组合分析"
+  author: "赵颐安"
+  date: today
+  chapters:
+    - index.qmd
+    - body/01_research_background.qmd
+    - body/02_data_description.qmd
+    - body/03_beta_estimation.qmd
+    - body/04_portfolio_analysis.qmd
+    - body/05_conclusions.qmd
+    - body/06_ai_usage.qmd
+    - body/07_thanks.qmd
+
+format:
+  html:
+    theme: cosmo
