@@ -14,7 +14,7 @@
     "href": "index.html#金融数据分析与建模-小组课程分享",
     "title": "A股Beta系数估计与投资组合分析-课堂分享",
     "section": "金融数据分析与建模 · 小组课程分享",
-    "text": "金融数据分析与建模 · 小组课程分享\n\n报告人: 赵颐安\n小组成员: 赵颐安、谢涵宇、周楷东、李思涵、李明阳\n课程: 金融数据分析与建模\n日期: 2026年4月",
+    "text": "金融数据分析与建模 · 小组课程分享\n\n报告小组: G6\n课程: 金融数据分析与建模\n日期: 2026年4月",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
     ]
@@ -24,7 +24,7 @@
     "href": "index.html#目录",
     "title": "A股Beta系数估计与投资组合分析-课堂分享",
     "section": "目录",
-    "text": "目录\n\n研究背景与目的\n数据说明\nBeta系数估计分析\n投资组合分析\n主要结论\nAI工具使用\n谢谢聆听",
+    "text": "目录\n\n分析思路\n数据说明\nBeta系数估计分析\n投资组合分析\n主要结论\nAI工具使用\n感谢与交流",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
     ]
@@ -45,16 +45,6 @@
     "title": "A股Beta系数估计与投资组合分析-课堂分享",
     "section": "分析方法",
     "text": "分析方法\n\nCAPM模型: 资本资产定价模型估计Beta\nOLS回归: 最小二乘法进行参数估计\n滚动窗口: 60日滚动窗口捕捉Beta时变特征\n均值-方差优化: 构建有效前沿\n蒙特卡洛模拟: 狄利克雷分布采样",
-    "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
-    ]
-  },
-  {
-    "objectID": "index.html#小组成员分工",
-    "href": "index.html#小组成员分工",
-    "title": "A股Beta系数估计与投资组合分析-课堂分享",
-    "section": "小组成员分工",
-    "text": "小组成员分工\n\n\n\n成员\n分工\n\n\n\n\n赵颐安\n报告撰写与PPT制作\n\n\n谢涵宇\n数据获取与清洗\n\n\n周楷东\nBeta估计建模\n\n\n李思涵\n投资组合分析\n\n\n李明阳\n有效前沿优化",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>A股Beta系数估计与投资组合分析</span>"
     ]
@@ -372,51 +362,41 @@
   {
     "objectID": "body/07_thanks.html",
     "href": "body/07_thanks.html",
-    "title": "谢谢聆听",
+    "title": "完整报告",
     "section": "",
     "text": "报告要点回顾",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>完整报告</span>"
     ]
   },
   {
     "objectID": "body/07_thanks.html#报告要点回顾",
     "href": "body/07_thanks.html#报告要点回顾",
-    "title": "谢谢聆听",
+    "title": "完整报告",
     "section": "",
     "text": "研究内容\n\nA股5只股票的Beta系数估计: 工商银行、伊利股份、中兴通讯、云南白药、中国石化\n系统性风险的时变特征分析: 全样本、分年度、滚动窗口三个维度\n等权重投资组合绩效评估: 收益率、波动率、最大回撤、夏普比率\n有效前沿构建与优化: 最小方差组合、最大夏普组合\n\n\n\n主要发现\n\n\n\n发现\n具体结论\n\n\n\n\nBeta行业差异\n科技股Beta最高(1.20)，银行股最低(0.18)\n\n\nBeta时变特征\n2020年疫情期间Beta下降，2022年调整期上升\n\n\n分散化效果\n等权组合降低风险约34-36%\n\n\n最优组合\n最大夏普组合夏普比率达0.40\n\n\n\n\n\n分析方法\n\nCAPM模型 + OLS回归\n滚动窗口估计（60日）\n均值-方差优化\n蒙特卡洛模拟（狄利克雷分布采样）\n\n\n\nAI工具应用\n\nakshare金融数据库\nstatsmodels计量建模\nscipy.optimize组合优化\nMatplotlib/Seaborn可视化",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>完整报告</span>"
     ]
   },
   {
     "objectID": "body/07_thanks.html#联系方式",
     "href": "body/07_thanks.html#联系方式",
-    "title": "谢谢聆听",
+    "title": "完整报告",
     "section": "联系方式",
     "text": "联系方式\n报告小组: G6\n课程: 金融数据分析与建模\n时间: 2026年4月\n\n\n\n\n\n\n\nNote欢迎提问与交流！\n\n\n\n如有任何问题，包括： - 研究方法的疑问 - 数据处理的讨论 - 代码实现的细节 - 投资建议的探讨\n欢迎在评论区留言，我们一起交流学习！",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>完整报告</span>"
     ]
   },
   {
     "objectID": "body/07_thanks.html#参考资源",
     "href": "body/07_thanks.html#参考资源",
-    "title": "谢谢聆听",
+    "title": "完整报告",
     "section": "参考资源",
     "text": "参考资源\n\n\n\n资源\n链接\n\n\n\n\nakshare文档\nhttps://akshare.akfamily.xyz/\n\n\nstatsmodels文档\nhttps://www.statsmodels.org/\n\n\nscipy文档\nhttps://docs.scipy.org/\n\n\nQuarto官网\nhttps://quarto.org/",
     "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
-    ]
-  },
-  {
-    "objectID": "body/07_thanks.html#附录核心代码索引",
-    "href": "body/07_thanks.html#附录核心代码索引",
-    "title": "谢谢聆听",
-    "section": "附录：核心代码索引",
-    "text": "附录：核心代码索引\n\n\n\n文件\n功能\n\n\n\n\ndata_download.ipynb\n数据获取与清洗\n\n\nbeta_estimation.ipynb\nBeta系数估计\n\n\nportfolio_analysis.ipynb\n投资组合分析\n\n\n蒙特卡洛模拟困境.ipynb\n高维数据采样问题",
-    "crumbs": [
-      "<span class='chapter-number'>8</span>  <span class='chapter-title'>谢谢聆听</span>"
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>完整报告</span>"
     ]
   }
 ]
