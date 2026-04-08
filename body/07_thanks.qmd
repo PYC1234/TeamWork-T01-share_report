@@ -1,6 +1,6 @@
-## 完整报告
+## 7. 感谢与说明
 
-- 完整分析报告：https://github.com/chaoyian/teamworkquartobook
+- 完整分析报告：[A股个股Beta系数估计与投资组合分析](https://github.com/chaoyian/teamworkquartobook)
 
 ## 报告要点回顾
 
@@ -53,9 +53,7 @@
 - 研究方法的疑问
 - 数据处理的讨论
 - 代码实现的细节
-- 投资建议的探讨
 
-欢迎在评论区留言，我们一起交流学习！
 :::
 
 ---
